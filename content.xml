@@ -1,0 +1,1515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>nova</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260508164406OF0VU2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260508164406ORSCQX</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>MI PRIMERA AUDICIÓN</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ernesto Gómez Menor</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Actividad a realizar en la clase de trompeta para la mejora de la interpretación.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>nova</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778249772413</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+      <odeBlockId>block-1778151099911-2d657xit1</odeBlockId>
+      <blockName>Introducción del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+          <odeBlockId>block-1778151099911-2d657xit1</odeBlockId>
+          <odeIdeviceId>idevice-1778151099908-s11koka2c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Bienvenido al módulo donde exploraremos como funciona la interpretación y apreciación de la trompeta en una audición. En las siguientes secciones vamos a encontrar una explicación del proyecto que se va llevar a cabo, que es lo que va a hacer el alumnado y la finalidad del proyecto.</p>
+<p><img src="{{context_path}}/content/resources/Presentacion.png" width="659" height="359" alt="Imagen creada por IA con Google Gemini." /></p>
+<p>Imagen creada por IA con Google Gemini</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778151099908-s11koka2c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Bienvenido al módulo donde exploraremos como funciona la interpretación y apreciación de la trompeta en una audición. En las siguientes secciones vamos a encontrar una explicación del proyecto que se va llevar a cabo, que es lo que va a hacer el alumnado y la finalidad del proyecto.</p>\n<p><img src=\"{{context_path}}/content/resources/Presentacion.png\" width=\"659\" height=\"359\" alt=\"Imagen creada por IA con Google Gemini.\" /></p>\n<p>Imagen creada por IA con Google Gemini</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+      <odeBlockId>block-1778176880386-wl1ihovot</odeBlockId>
+      <blockName>Descripción del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+          <odeBlockId>block-1778176880386-wl1ihovot</odeBlockId>
+          <odeIdeviceId>idevice-1778176880388-enlpyyj6n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto tiene como finalidad enseñar al alumnado cómo preparar y realizar correctamente una audicion de trompeta, desarrollando habilidades musicales, técnicas e interpretativas necesarias para actuar en público con seguridad y calidad artística.</p>
+<p style="text-align: justify;">A lo largo del proyecto, el alumnado trabajará aspectos fundamentales com la respiración, la embocadura, la afinación, la lectura musical, la expresión artística y el control escénico Además, aprenderá a organizar un repertorio adecuado al nivel instrumental y a gestionar los nervios antes de una actuación.</p>
+<p style="text-align: justify;">Utilizaremos herramientas como Music Speed Changer, que nos resultaran de gran utilidad para poder afrontar la actividad.</p>
+<p style="text-align: justify;">La actividad culminará con una audición final en la que cada participante interpretará una o varias piezas musicales ante un público formado por compañeros, profesorado y familias.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778176880388-enlpyyj6n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto tiene como finalidad enseñar al alumnado cómo preparar y realizar correctamente una audicion de trompeta, desarrollando habilidades musicales, técnicas e interpretativas necesarias para actuar en público con seguridad y calidad artística.</p>\n<p style=\"text-align: justify;\">A lo largo del proyecto, el alumnado trabajará aspectos fundamentales com la respiración, la embocadura, la afinación, la lectura musical, la expresión artística y el control escénico Además, aprenderá a organizar un repertorio adecuado al nivel instrumental y a gestionar los nervios antes de una actuación.</p>\n<p style=\"text-align: justify;\">Utilizaremos herramientas como Music Speed Changer, que nos resultaran de gran utilidad para poder afrontar la actividad.</p>\n<p style=\"text-align: justify;\">La actividad culminará con una audición final en la que cada participante interpretará una o varias piezas musicales ante un público formado por compañeros, profesorado y familias.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+      <odeBlockId>block-1778177972600-qj31scj4f</odeBlockId>
+      <blockName>Qué hace el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+          <odeBlockId>block-1778177972600-qj31scj4f</odeBlockId>
+          <odeIdeviceId>idevice-1778177972601-5wlvok6ss</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El proyecto pretende que el alumnado desarrolle la capacidad de realizar una audición de forma crítica y reflexiva mediante el uso de aplicaciones, con el fin de realizar una escucha sobre su ejecución. Durante el proyecto, se trabajan aspectos técnicos como la afinación , el ritmo y la calidad del sonido. Así como elementos musicales como la expresividad, el fraseo y las dinámicas.</p>
+<p style="text-align: justify;">Además se fomenta la participación activa del alumnado en su proceso de aprendizaje, promoviendo la autoevaluación.</p>
+<p>El proceso consiste en:</p>
+<ul>
+<li style="text-align: justify;">Realizar una serie de cuestiones para poner en valor la actividad.</li>
+<li style="text-align: justify;">Elegir una obra acorde con el nivel del alumnado.</li>
+<li style="text-align: justify;">Preparar dicha obra en el aula para realizar después su desarrollo.</li>
+<li style="text-align: justify;">Realizar un simulacro de dicha pieza para poner al alumno en situación</li>
+<li style="text-align: justify;">Ejecutar dicha pieza en una adición delante de un público.</li>
+</ul>
+<p style="text-align: justify;">Gracias a Google drive el alumnado puede ordenar y visualizar sus piezas para poder trabajarlas y tener un mejor acceso a sus anotaciones guardadas.</p>
+<p style="text-align: justify;"><img src="{{context_path}}/content/resources/Trompetista utilizando music Speed Changer.png" width="659" height="359" alt="" /></p>
+<p style="text-align: justify;">Imagen generada por IA con Google Gemini.</p>
+<p style="text-align: justify;"></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778177972601-5wlvok6ss","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El proyecto pretende que el alumnado desarrolle la capacidad de realizar una audición de forma crítica y reflexiva mediante el uso de aplicaciones, con el fin de realizar una escucha sobre su ejecución. Durante el proyecto, se trabajan aspectos técnicos como la afinación , el ritmo y la calidad del sonido. Así como elementos musicales como la expresividad, el fraseo y las dinámicas.</p>\n<p style=\"text-align: justify;\">Además se fomenta la participación activa del alumnado en su proceso de aprendizaje, promoviendo la autoevaluación.</p>\n<p>El proceso consiste en:</p>\n<ul>\n<li style=\"text-align: justify;\">Realizar una serie de cuestiones para poner en valor la actividad.</li>\n<li style=\"text-align: justify;\">Elegir una obra acorde con el nivel del alumnado.</li>\n<li style=\"text-align: justify;\">Preparar dicha obra en el aula para realizar después su desarrollo.</li>\n<li style=\"text-align: justify;\">Realizar un simulacro de dicha pieza para poner al alumno en situación</li>\n<li style=\"text-align: justify;\">Ejecutar dicha pieza en una adición delante de un público.</li>\n</ul>\n<p style=\"text-align: justify;\">Gracias a Google drive el alumnado puede ordenar y visualizar sus piezas para poder trabajarlas y tener un mejor acceso a sus anotaciones guardadas.</p>\n<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/Trompetista utilizando music Speed Changer.png\" width=\"659\" height=\"359\" alt=\"\" /></p>\n<p style=\"text-align: justify;\">Imagen generada por IA con Google Gemini.</p>\n<p style=\"text-align: justify;\"></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+      <odeBlockId>block-1778179274623-ppj85njmw</odeBlockId>
+      <blockName>¿Para qué?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+          <odeBlockId>block-1778179274623-ppj85njmw</odeBlockId>
+          <odeIdeviceId>idevice-1778179274623-qk6ug7gh4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Realizar una audición de trompeta sirve para mostrar el progreso musical y técnico del alumnado mediante una interpretación pública.</p>
+<p>Las finalidades principales son:</p>
+<ul>
+<li>Mejorar la técnica y el dominio de la trompeta.</li>
+<li>Desarrollar la seguridad y confianza al tocar en público.</li>
+<li>Aprender a controlar los nervios y la concentración</li>
+<li>Fomentar la responsabilidad y el hábito de estudio.</li>
+<li>Trabajar la expresión musical y artística.</li>
+<li>Valorar el esfuerzo y la constancia del aprendizaje musical.</li>
+<li>Compartir la música con compañeros, familias y comunidad educativa.</li>
+<li>Motivar al alumnado mediante objetivos reales de interpretación.</li>
+<li>Evaluar el nivel interpretativo y la evolución musical.</li>
+<li>Favorecer la escucha activa y el respeto hacia otros intérpretes.</li>
+</ul>
+<p>La audición permite que el alumnado viva una experiencia musical completa, similar a la de un concierto, aprendiendo normas escénicas, comunicación artística y trabajo emocional. También fortalece la autoestima y el interés por la música como forma de expresión cultural y personal.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778179274623-qk6ug7gh4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Realizar una audición de trompeta sirve para mostrar el progreso musical y técnico del alumnado mediante una interpretación pública.</p>\n<p>Las finalidades principales son:</p>\n<ul>\n<li>Mejorar la técnica y el dominio de la trompeta.</li>\n<li>Desarrollar la seguridad y confianza al tocar en público.</li>\n<li>Aprender a controlar los nervios y la concentración</li>\n<li>Fomentar la responsabilidad y el hábito de estudio.</li>\n<li>Trabajar la expresión musical y artística.</li>\n<li>Valorar el esfuerzo y la constancia del aprendizaje musical.</li>\n<li>Compartir la música con compañeros, familias y comunidad educativa.</li>\n<li>Motivar al alumnado mediante objetivos reales de interpretación.</li>\n<li>Evaluar el nivel interpretativo y la evolución musical.</li>\n<li>Favorecer la escucha activa y el respeto hacia otros intérpretes.</li>\n</ul>\n<p>La audición permite que el alumnado viva una experiencia musical completa, similar a la de un concierto, aprendiendo normas escénicas, comunicación artística y trabajo emocional. También fortalece la autoestima y el interés por la música como forma de expresión cultural y personal.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+      <odeBlockId>block-1778179989273-3dz24fo37</odeBlockId>
+      <blockName>¿Qué vas a aprender?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>51b5a768-412b-4226-bcfa-697c05532a25</odePageId>
+          <odeBlockId>block-1778179989273-3dz24fo37</odeBlockId>
+          <odeIdeviceId>idevice-1778179989273-4hsxkheoc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto no solo aprendes una cosa si no que demuestras y desarrollas varias habilidades musicales al mismo tiempo. </p>
+<p>En concreto, aprenderas a:</p>
+<ul>
+<li>Cómo prepararte mejor.</li>
+<li>Cómo estudiar de forma eficiente.</li>
+<li>Qué puntos fuertes tienes.</li>
+<li>Que necesitas mejorar para el siguiente nivel.</li>
+</ul>
+<p>Además, este proyecto te ayudará a desarrollar tu autonomía como músico, ya que aprenderás a evaluar tu propio trabajo y a tomar decisiones para mejorar de forma progresiva.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778179989273-4hsxkheoc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto no solo aprendes una cosa si no que demuestras y desarrollas varias habilidades musicales al mismo tiempo. </p>\n<p>En concreto, aprenderas a:</p>\n<ul>\n<li>Cómo prepararte mejor.</li>\n<li>Cómo estudiar de forma eficiente.</li>\n<li>Qué puntos fuertes tienes.</li>\n<li>Que necesitas mejorar para el siguiente nivel.</li>\n</ul>\n<p>Además, este proyecto te ayudará a desarrollar tu autonomía como músico, ya que aprenderás a evaluar tu propio trabajo y a tomar decisiones para mejorar de forma progresiva.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778182674361-hyo39vieb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto Final</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto Final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778182674361-hyo39vieb</odePageId>
+      <odeBlockId>block-1778182711639-x3yw4hlwo</odeBlockId>
+      <blockName>Decripción del Producto Final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778182674361-hyo39vieb</odePageId>
+          <odeBlockId>block-1778182711639-x3yw4hlwo</odeBlockId>
+          <odeIdeviceId>idevice-1778182711636-9o4oxi46g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final de este proyecto consiste en la presentación e interpretación musical con la trompeta ante un público, donde el ejecutante demuestra sus habilidades técnicas, musicales y expresivas adquiridas durante su preparación.</p>
+<p>Para ello seguirá estos pasos:</p>
+<ul>
+<li>Una lluvia de ideas, para contrastar diferentes opiniones con los compañeros.</li>
+<li>Elección de una obra que se elegirá en función del nivel de alumnado.</li>
+<li>En el siguiente paso prepararemos la obra de manera coherente, aplicando todos los recursos técnicos adaptados al nivel del alumno.</li>
+<li>Realizaremos un simulacro, para poner en valor todo lo trabajado.</li>
+<li>Desarrollaremos todo lo aprendido en una audición en público.</li>
+</ul>
+<p>El objetivo no es solo obtener una buena interpretación final, si no que sea capaz de reconocer su propio progreso y entender cómo has mejorado gracias a la escucha y la reflexión.</p>
+<p>Todo esto será acompañado con una buena reflexión en la que explique:</p>
+<ul>
+<li>Qué se ha mejorado.</li>
+<li>Qué dificultades has encontrado.</li>
+<li>Qúe te ha aydado más durante el proceso.</li>
+</ul>
+<p>El producto final no será solo una audición, si no también una muestra de la capacidad por aprender de forma autónoma utilizando herramientas digitales de manera responsable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778182711636-9o4oxi46g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final de este proyecto consiste en la presentación e interpretación musical con la trompeta ante un público, donde el ejecutante demuestra sus habilidades técnicas, musicales y expresivas adquiridas durante su preparación.</p>\n<p>Para ello seguirá estos pasos:</p>\n<ul>\n<li>Una lluvia de ideas, para contrastar diferentes opiniones con los compañeros.</li>\n<li>Elección de una obra que se elegirá en función del nivel de alumnado.</li>\n<li>En el siguiente paso prepararemos la obra de manera coherente, aplicando todos los recursos técnicos adaptados al nivel del alumno.</li>\n<li>Realizaremos un simulacro, para poner en valor todo lo trabajado.</li>\n<li>Desarrollaremos todo lo aprendido en una audición en público.</li>\n</ul>\n<p>El objetivo no es solo obtener una buena interpretación final, si no que sea capaz de reconocer su propio progreso y entender cómo has mejorado gracias a la escucha y la reflexión.</p>\n<p>Todo esto será acompañado con una buena reflexión en la que explique:</p>\n<ul>\n<li>Qué se ha mejorado.</li>\n<li>Qué dificultades has encontrado.</li>\n<li>Qúe te ha aydado más durante el proceso.</li>\n</ul>\n<p>El producto final no será solo una audición, si no también una muestra de la capacidad por aprender de forma autónoma utilizando herramientas digitales de manera responsable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+      <odeBlockId>block-1778183919449-z8swrzjub</odeBlockId>
+      <blockName>Actividad 1: Lluvia de Ideas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+          <odeBlockId>block-1778183919449-z8swrzjub</odeBlockId>
+          <odeIdeviceId>idevice-1778183919447-grtvjfdkt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad 1: Lluvia de ideas.</p>
+<ul>
+<li>Realizamos una serie de cuestiones entre el alumando. ¿Que se toca? ¿Donde se realiza? ¿Para que sirve? ¿Como hay que ir vestidos? ¿Como me preparo? Etc...<br /></li>
+<li>Ponemos en común todas las preguntas.</li>
+<li>Reflexionamos a cerca de ellas.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778183919447-grtvjfdkt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad 1: Lluvia de ideas.</p>\n<ul>\n<li>Realizamos una serie de cuestiones entre el alumando. ¿Que se toca? ¿Donde se realiza? ¿Para que sirve? ¿Como hay que ir vestidos? ¿Como me preparo? Etc...<br /></li>\n<li>Ponemos en común todas las preguntas.</li>\n<li>Reflexionamos a cerca de ellas.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+      <odeBlockId>block-1778184445333-0kgnmoss9</odeBlockId>
+      <blockName>Actividad 2: Elección de la obra</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+          <odeBlockId>block-1778184445333-0kgnmoss9</odeBlockId>
+          <odeIdeviceId>idevice-1778184445333-pi2t52865</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad 2: Eleción de la obra.</p>
+<p style="text-align: justify;">Seleccionamos una obra entre varias, que se adapten al nivel del alumno. Para ello tendremos en cuenta las dificultades técnicas del ejecutante para adaptarla a su nivel interpretativo.</p>
+<p><img src="{{context_path}}/content/resources/Elecicion de un obra.png" title="Elección de una obra" width="659" height="359" alt="" /></p>
+<p>Imagen generada con IA Google Gemini</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778184445333-pi2t52865","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad 2: Eleción de la obra.</p>\n<p style=\"text-align: justify;\">Seleccionamos una obra entre varias, que se adapten al nivel del alumno. Para ello tendremos en cuenta las dificultades técnicas del ejecutante para adaptarla a su nivel interpretativo.</p>\n<p><img src=\"{{context_path}}/content/resources/Elecicion de un obra.png\" title=\"Elección de una obra\" width=\"659\" height=\"359\" alt=\"\" /></p>\n<p>Imagen generada con IA Google Gemini</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+      <odeBlockId>block-1778184955603-vvzar041h</odeBlockId>
+      <blockName>Actividad 3: Preparación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+          <odeBlockId>block-1778184955603-vvzar041h</odeBlockId>
+          <odeIdeviceId>idevice-1778184955603-38jr9dgym</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad 3: Preparación.</p>
+<p>Durante esta actividad desarrollaremos los siguientes apartados:</p>
+<p>1. Escuchar la obra:</p>
+<ul>
+<li>Escucharemos diferentes interpretaciones.</li>
+<li>Identificaremos el estilo, tempo y carácter musical.</li>
+</ul>
+<p>2. Lectura de partitura:</p>
+<ul>
+<li>Analizaremos las notas, dinámicas y articulaciones.</li>
+<li>Marcaremos las respiraciones y pasajes difíciles.</li>
+</ul>
+<p>3. Calentamiento diario:</p>
+<ul>
+<li>Haremos ejercicios de respiración.</li>
+<li>Notas largas.</li>
+<li>Flexibilidad del labio y articulación.</li>
+</ul>
+<p>4. Práctica Técnica:</p>
+<ul>
+<li>Trabajaremos escalas y arpegios.</li>
+<li>Haremos ejercicios de digitación y velocidad.</li>
+<li>Emplearemos el metrónomo.</li>
+</ul>
+<p>5. Estudio por fragmentos:</p>
+<ul>
+<li>Divideremos la obra en secciones pequeñas.</li>
+<li>Repetiremos lentamente cada parte.</li>
+<li>Aumentaremos la velocidad progresivamente con la aplicación (Speed music changer).</li>
+</ul>
+<p>6. Trabajo de afinación:</p>
+<ul>
+<li>Practicaremos con el afinador.</li>
+<li>Ajustaremos la emisión y el apoyo del aire.</li>
+</ul>
+<p>7. Interpretación musical:</p>
+<ul>
+<li>Practicaremos las dinámicas y el fraseo.</li>
+<li>Expresaremos el carácter de la obra.</li>
+</ul>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/siC3yGgk2PE?si=mum93utQx5rbq-5S" allowfullscreen="allowfullscreen"></iframe></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778184955603-38jr9dgym","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad 3: Preparación.</p>\n<p>Durante esta actividad desarrollaremos los siguientes apartados:</p>\n<p>1. Escuchar la obra:</p>\n<ul>\n<li>Escucharemos diferentes interpretaciones.</li>\n<li>Identificaremos el estilo, tempo y carácter musical.</li>\n</ul>\n<p>2. Lectura de partitura:</p>\n<ul>\n<li>Analizaremos las notas, dinámicas y articulaciones.</li>\n<li>Marcaremos las respiraciones y pasajes difíciles.</li>\n</ul>\n<p>3. Calentamiento diario:</p>\n<ul>\n<li>Haremos ejercicios de respiración.</li>\n<li>Notas largas.</li>\n<li>Flexibilidad del labio y articulación.</li>\n</ul>\n<p>4. Práctica Técnica:</p>\n<ul>\n<li>Trabajaremos escalas y arpegios.</li>\n<li>Haremos ejercicios de digitación y velocidad.</li>\n<li>Emplearemos el metrónomo.</li>\n</ul>\n<p>5. Estudio por fragmentos:</p>\n<ul>\n<li>Divideremos la obra en secciones pequeñas.</li>\n<li>Repetiremos lentamente cada parte.</li>\n<li>Aumentaremos la velocidad progresivamente con la aplicación (Speed music changer).</li>\n</ul>\n<p>6. Trabajo de afinación:</p>\n<ul>\n<li>Practicaremos con el afinador.</li>\n<li>Ajustaremos la emisión y el apoyo del aire.</li>\n</ul>\n<p>7. Interpretación musical:</p>\n<ul>\n<li>Practicaremos las dinámicas y el fraseo.</li>\n<li>Expresaremos el carácter de la obra.</li>\n</ul>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/siC3yGgk2PE?si=mum93utQx5rbq-5S\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+      <odeBlockId>block-1778222495672-8lb9kkx68</odeBlockId>
+      <blockName>Actividad 4: Simulacro</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+          <odeBlockId>block-1778222495672-8lb9kkx68</odeBlockId>
+          <odeIdeviceId>idevice-1778222495672-uwnudjpj5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad 4: Simulacro.</p>
+<p>Realizaremos un simulacro de como será nuestra audición para ponernos en situación.</p>
+<p>Para ello nos ayudaremos de un Play Alone que nos ayudará a tocar con el acompañamiento de la obra. </p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778222495672-uwnudjpj5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad 4: Simulacro.</p>\n<p>Realizaremos un simulacro de como será nuestra audición para ponernos en situación.</p>\n<p>Para ello nos ayudaremos de un Play Alone que nos ayudará a tocar con el acompañamiento de la obra. </p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+      <odeBlockId>block-1778223430712-urkrky564</odeBlockId>
+      <blockName>Actividad 5: Audición</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778183906656-7p7gxybqz</odePageId>
+          <odeBlockId>block-1778223430712-urkrky564</odeBlockId>
+          <odeIdeviceId>idevice-1778223430713-2n2ht5so0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad 5: Audición.</p>
+<p>Como última actividad, pondremos en práctica todo lo trabajado anteriormente. Realizando una audición delante de un público formado por alumnos, profesores y familias.</p>
+<p>Durante esta actividad tendremos en cuenta:</p>
+<ul>
+<li>Realizar un buen calentamiento.</li>
+<li>La presentación.</li>
+<li>El saludo hacia el público.</li>
+<li>El protocolo escénico.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+<p>Imagen generada con IA de Google Gemini.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778223430713-2n2ht5so0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad 5: Audición.</p>\n<p>Como última actividad, pondremos en práctica todo lo trabajado anteriormente. Realizando una audición delante de un público formado por alumnos, profesores y familias.</p>\n<p>Durante esta actividad tendremos en cuenta:</p>\n<ul>\n<li>Realizar un buen calentamiento.</li>\n<li>La presentación.</li>\n<li>El saludo hacia el público.</li>\n<li>El protocolo escénico.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>\n<p>Imagen generada con IA de Google Gemini.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778224223078-072ntoi0t</odePageId>
+  <odeParentPageId>page-1778183906656-7p7gxybqz</odeParentPageId>
+  <pageName>Linea del tiempo</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Linea del tiempo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778224223078-072ntoi0t</odePageId>
+      <odeBlockId>block-1778224233146-elu5rvcu5</odeBlockId>
+      <blockName>Secuencia de actividades</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778224223078-072ntoi0t</odePageId>
+          <odeBlockId>block-1778224233146-elu5rvcu5</odeBlockId>
+          <odeIdeviceId>idevice-1778224233145-92hksr9va</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip1.png" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Gráfico línea de tiempo creado por Ernesto Gómez Menor</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778224233145-92hksr9va","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip1.png\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Gráfico línea de tiempo creado por Ernesto Gómez Menor</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778225688511-8l5ibowau</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778225688511-8l5ibowau</odePageId>
+      <odeBlockId>block-1778225716916-pmvpcarxi</odeBlockId>
+      <blockName>Recursos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778225688511-8l5ibowau</odePageId>
+          <odeBlockId>block-1778225716916-pmvpcarxi</odeBlockId>
+          <odeIdeviceId>idevice-1778225716914-3hx0kucqa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este apartado podremos observar tanto los recursos para el alumnado como para los docentes que quieran llevar a cabo la actividad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778225716914-3hx0kucqa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este apartado podremos observar tanto los recursos para el alumnado como para los docentes que quieran llevar a cabo la actividad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778225688511-8l5ibowau</odePageId>
+      <odeBlockId>block-1778226651614-r281xyu17</odeBlockId>
+      <blockName>Curación de contenidos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778225688511-8l5ibowau</odePageId>
+          <odeBlockId>block-1778226651614-r281xyu17</odeBlockId>
+          <odeIdeviceId>idevice-1778226651614-jwsup4mu6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="https://www.symbaloo.com/shared/AAAAActN3csAA41-5ETKMg==" title="Symbaloo" alt="" /><img src="https://www.symbaloo.com/shared/AAAAActN3csAA41-5ETKMg==" alt="" /></p>
+<p></p>
+<p><iframe width="300" height="150" src="https://padlet.com/ernestrompeta/preparacion-la-audicion-dktgcb4vmxi8btl9"></iframe></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778226651614-jwsup4mu6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"https://www.symbaloo.com/shared/AAAAActN3csAA41-5ETKMg==\" title=\"Symbaloo\" alt=\"\" /><img src=\"https://www.symbaloo.com/shared/AAAAActN3csAA41-5ETKMg==\" alt=\"\" /></p>\n<p></p>\n<p><iframe width=\"300\" height=\"150\" src=\"https://padlet.com/ernestrompeta/preparacion-la-audicion-dktgcb4vmxi8btl9\"></iframe></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778225688511-8l5ibowau</odePageId>
+      <odeBlockId>block-1778228388693-pvkoyamdc</odeBlockId>
+      <blockName>Curación de contenidos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778225688511-8l5ibowau</odePageId>
+          <odeBlockId>block-1778228388693-pvkoyamdc</odeBlockId>
+          <odeIdeviceId>idevice-1778228388693-jytdi93pb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip5.png" />   </p>
+<p><a href="https://www.symbaloo.com/mix/mi-webmix-3c3b">https://www.symbaloo.com/mix/mi-webmix-3c3b</a></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778228388693-jytdi93pb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip5.png\" />   </p>\n<p><a href=\"https://www.symbaloo.com/mix/mi-webmix-3c3b\">https://www.symbaloo.com/mix/mi-webmix-3c3b</a></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778230183360-i6d8xbv7i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778230183360-i6d8xbv7i</odePageId>
+      <odeBlockId>block-1778230291244-lg0nvr6ks</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778230183360-i6d8xbv7i</odePageId>
+          <odeBlockId>block-1778230291244-lg0nvr6ks</odeBlockId>
+          <odeIdeviceId>idevice-1778230291244-3ef9ru5r2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Esta situación de aprendizaje se centra en el uso de la audición como herramienta para mejorar la interpretación.</p>
+<p style="text-align: justify;">Dentro de este contexto, esta dirigida al alumnado de enseñanzas básicas de 3º y 4º de la especialidad de trompeta.</p>
+<p style="text-align: justify;">Su metodología es centrada y activa en el alumnado, basada en la reflexión y el uso de herramientas digitales para la práctica instrumental.</p>
+<p style="text-align: justify;">En cuanto a la atención a la diversidad, siempre se adapta al ritmo y nivel del alumnado, permitiendo siempre diferentes niveles de dificultad y ofreciendo apoyo visual y auditivo.</p>
+<p style="text-align: justify;">La evaluación se realizara de forma continua y formativa. Para ello utilizaremos instrumentos como rúbricas y dianas de autoevaluación.</p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778230291244-3ef9ru5r2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Esta situación de aprendizaje se centra en el uso de la audición como herramienta para mejorar la interpretación.</p>\n<p style=\"text-align: justify;\">Dentro de este contexto, esta dirigida al alumnado de enseñanzas básicas de 3º y 4º de la especialidad de trompeta.</p>\n<p style=\"text-align: justify;\">Su metodología es centrada y activa en el alumnado, basada en la reflexión y el uso de herramientas digitales para la práctica instrumental.</p>\n<p style=\"text-align: justify;\">En cuanto a la atención a la diversidad, siempre se adapta al ritmo y nivel del alumnado, permitiendo siempre diferentes niveles de dificultad y ofreciendo apoyo visual y auditivo.</p>\n<p style=\"text-align: justify;\">La evaluación se realizara de forma continua y formativa. Para ello utilizaremos instrumentos como rúbricas y dianas de autoevaluación.</p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778230183360-i6d8xbv7i</odePageId>
+      <odeBlockId>block-1778230926854-8h0nsswe2</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778230183360-i6d8xbv7i</odePageId>
+          <odeBlockId>block-1778230926854-8h0nsswe2</odeBlockId>
+          <odeIdeviceId>idevice-1778230926855-97q6cjvuy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Los criterios de evaluación a tener en cuenta se muestran en una tabla de relación de tareas en la que se tienen en cuenta detalles de como llevar a cabo el agrupamiento y el tiempo aproximado de cada tarea o herramienta que podemos necesitar.</p>
+<p style="text-align: justify;">Las tareas y los criterios de evaluación son adaptables al alumnado, para poder acompañar al alumnado en todo momento y se un apoyo en su desarrollo.</p>
+<p style="text-align: justify;">Las sesiones se adapta a las necesidades específicas del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778230926855-97q6cjvuy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Los criterios de evaluación a tener en cuenta se muestran en una tabla de relación de tareas en la que se tienen en cuenta detalles de como llevar a cabo el agrupamiento y el tiempo aproximado de cada tarea o herramienta que podemos necesitar.</p>\n<p style=\"text-align: justify;\">Las tareas y los criterios de evaluación son adaptables al alumnado, para poder acompañar al alumnado en todo momento y se un apoyo en su desarrollo.</p>\n<p style=\"text-align: justify;\">Las sesiones se adapta a las necesidades específicas del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778230183360-i6d8xbv7i</odePageId>
+      <odeBlockId>block-1778231354194-01238pbsh</odeBlockId>
+      <blockName>Relación de tareas con Criterios de Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778230183360-i6d8xbv7i</odePageId>
+          <odeBlockId>block-1778231354194-01238pbsh</odeBlockId>
+          <odeIdeviceId>idevice-1778231354194-xwtr495wu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><iframe width="560" height="315" src="https://docs.google.com/document/d/e/2PACX-1vTqwAeyP5leScZf14FEY0E5MAZV7rNJkaVv0Vinp-3i-nmMScyK4XHHW3w79WxFvzdspG2fkd-brnI3/pub?embedded=true"></iframe></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778231354194-xwtr495wu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><iframe width=\"560\" height=\"315\" src=\"https://docs.google.com/document/d/e/2PACX-1vTqwAeyP5leScZf14FEY0E5MAZV7rNJkaVv0Vinp-3i-nmMScyK4XHHW3w79WxFvzdspG2fkd-brnI3/pub?embedded=true\"></iframe></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778232545534-slwgs5e38</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778232545534-slwgs5e38</odePageId>
+      <odeBlockId>block-1778237440779-jqbiv1iho</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778232545534-slwgs5e38</odePageId>
+          <odeBlockId>block-1778237440779-jqbiv1iho</odeBlockId>
+          <odeIdeviceId>idevice-1778237440780-ws62ix0gw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En el siguiente bloque encontramos en cada sección la evaluación que va a llevar el docente y la autoevaluación que va a ser llevada por el alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778237440780-ws62ix0gw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En el siguiente bloque encontramos en cada sección la evaluación que va a llevar el docente y la autoevaluación que va a ser llevada por el alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778232545534-slwgs5e38</odePageId>
+      <odeBlockId>block-1778232562426-6vqv98pw1</odeBlockId>
+      <blockName>Autoevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778232545534-slwgs5e38</odePageId>
+          <odeBlockId>block-1778232562426-6vqv98pw1</odeBlockId>
+          <odeIdeviceId>idevice-1778232562425-vpv05btww</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHIzGiUJEM/V5IRncTrdj8EKM83dBQyvw/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe></div>
+<p>Se va a utilizar una diana de evaluación para que el alumnado pueda valorar su propia interpretación después de la audición realizada.</p>
+<p style="text-align: justify;">Una vez realiza la audición final el alumno hará balance sobre su ejecución en el escenario y podrá valorar aspectos tales como: la afinación, el sonido, la postura corporal, la respiración, la memoria, etc.</p>
+<p style="text-align: justify;">Dichos resultados que obtenga el alumno no permitirán fomentar la autoevaluación y comparar la percepción del alumnado con la del docente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778232562425-vpv05btww","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"position: relative; width: 100%; height: 0; padding-top: 70.7071%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHIzGiUJEM/V5IRncTrdj8EKM83dBQyvw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe></div>\n<p>Se va a utilizar una diana de evaluación para que el alumnado pueda valorar su propia interpretación después de la audición realizada.</p>\n<p style=\"text-align: justify;\">Una vez realiza la audición final el alumno hará balance sobre su ejecución en el escenario y podrá valorar aspectos tales como: la afinación, el sonido, la postura corporal, la respiración, la memoria, etc.</p>\n<p style=\"text-align: justify;\">Dichos resultados que obtenga el alumno no permitirán fomentar la autoevaluación y comparar la percepción del alumnado con la del docente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778232545534-slwgs5e38</odePageId>
+      <odeBlockId>block-1778238048314-ybo9d40hk</odeBlockId>
+      <blockName>Evaluación docente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778232545534-slwgs5e38</odePageId>
+          <odeBlockId>block-1778238048314-ybo9d40hk</odeBlockId>
+          <odeIdeviceId>idevice-1778238048315-lo764t6mg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<p><img src="{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIOÌN.png" width="462" height="185" alt="" /></p>
+<p>En esta situación de aprendizaje se utilizan diferentes instrumentos de evaluación con el objetivo de recoger información sobre el proceso de aprendizaje del alumnado, ofrecer retroalimentación y favorecer la mejora de la interpretación musical mediante la escucha y la autoevaluación. </p>
+<p style="text-align: justify;"><br />En primer lugar utilizo una rúbrica de interpretación musical para evaluar la interpretación del alumnado, permitiendo valorar la evolución y la aplicación de mejoras. </p>
+<p style="text-align: justify;">En el simulacro se realiza una evaluación inicial y en la audición la evaluación final del progreso. <br />Se evalúa: afinación, ritmo, calidad del sonido, expresividad y la aplicación de correcciones. </p>
+<p style="text-align: justify;">Los resultados nos permiten detectar dificultades concretas, valorar la evolución entre grabaciones y ofrecer un feedback individualizado al alumnado. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778238048315-lo764t6mg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIOÌN.png\" width=\"462\" height=\"185\" alt=\"\" /></p>\n<p>En esta situación de aprendizaje se utilizan diferentes instrumentos de evaluación con el objetivo de recoger información sobre el proceso de aprendizaje del alumnado, ofrecer retroalimentación y favorecer la mejora de la interpretación musical mediante la escucha y la autoevaluación. </p>\n<p style=\"text-align: justify;\"><br />En primer lugar utilizo una rúbrica de interpretación musical para evaluar la interpretación del alumnado, permitiendo valorar la evolución y la aplicación de mejoras. </p>\n<p style=\"text-align: justify;\">En el simulacro se realiza una evaluación inicial y en la audición la evaluación final del progreso. <br />Se evalúa: afinación, ritmo, calidad del sonido, expresividad y la aplicación de correcciones. </p>\n<p style=\"text-align: justify;\">Los resultados nos permiten detectar dificultades concretas, valorar la evolución entre grabaciones y ofrecer un feedback individualizado al alumnado. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778240247717-1if2vu8kj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Atención a la diversidad</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778240247717-1if2vu8kj</odePageId>
+      <odeBlockId>block-1778240258274-r8ru0c321</odeBlockId>
+      <blockName>Atención a la diversidad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778240247717-1if2vu8kj</odePageId>
+          <odeBlockId>block-1778240258274-r8ru0c321</odeBlockId>
+          <odeIdeviceId>idevice-1778240258273-hr6liobs0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La atención a la diversidad en la audición de trompeta implica adaptar la enseñanza y las pruebas de interpretación para que todo el alumnado pueda desarrollar sus capacidades musicales, independientemente de sus características personales, físicas, cognitivas, sociales o culturales. </p>
+<p>Adaptación metodológica:</p>
+<ul>
+<li>El ritmo de aprendizaje.</li>
+<li>La dificultad del repertorio.</li>
+<li>Los ejercicios técnicos y auditivos.</li>
+<li>Las estrategias de respiración y embocadura.</li>
+<li>El tiempo de estudio y descanso.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778240258273-hr6liobs0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La atención a la diversidad en la audición de trompeta implica adaptar la enseñanza y las pruebas de interpretación para que todo el alumnado pueda desarrollar sus capacidades musicales, independientemente de sus características personales, físicas, cognitivas, sociales o culturales. </p>\n<p>Adaptación metodológica:</p>\n<ul>\n<li>El ritmo de aprendizaje.</li>\n<li>La dificultad del repertorio.</li>\n<li>Los ejercicios técnicos y auditivos.</li>\n<li>Las estrategias de respiración y embocadura.</li>\n<li>El tiempo de estudio y descanso.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778240536058-xkm8q5qdc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778240536058-xkm8q5qdc</odePageId>
+      <odeBlockId>block-1778240538422-ye8mppfjc</odeBlockId>
+      <blockName>Protección de datos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778240536058-xkm8q5qdc</odePageId>
+          <odeBlockId>block-1778240538422-ye8mppfjc</odeBlockId>
+          <odeIdeviceId>idevice-1778240538421-p1fumbkhj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip4.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778240538421-p1fumbkhj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip4.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778244630134-3ws801rsq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778244630134-3ws801rsq</odePageId>
+      <odeBlockId>block-1778244635335-su8ti7iys</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778244630134-3ws801rsq</odePageId>
+          <odeBlockId>block-1778244635335-su8ti7iys</odeBlockId>
+          <odeIdeviceId>idevice-1778244635334-x94o3ysj0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li>Actividad desarrollada por: Ernesto Gómez Menor</li>
+<li>Licencia: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</li>
+<li>Recursos utilizados: imágenes, videos, Canva, Pandlet, Symbaloo, Google docs y ExeLearning.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778244635334-x94o3ysj0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Actividad desarrollada por: Ernesto Gómez Menor</li>\n<li>Licencia: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</li>\n<li>Recursos utilizados: imágenes, videos, Canva, Pandlet, Symbaloo, Google docs y ExeLearning.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778244630134-3ws801rsq</odePageId>
+      <odeBlockId>block-1778244871621-d2gh97ii0</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778244630134-3ws801rsq</odePageId>
+          <odeBlockId>block-1778244871621-d2gh97ii0</odeBlockId>
+          <odeIdeviceId>idevice-1778244871619-7bdtlchjf</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">MI PRIMERA AUDICIÓN</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Actividad a realizar en la clase de trompeta para la mejora de la interpretación.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Ernesto Gómez Menor</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
